@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tcs",
+    "name": "TCS",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Tata Consultancy Services"
+  },
+  {
+    "id": "infosys",
+    "name": "Infosys",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 35,
+    "pattern": "Company Practice Set",
+    "description": "Infosys Limited"
+  },
+  {
+    "id": "wipro",
+    "name": "Wipro",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 35,
+    "pattern": "Company Practice Set",
+    "description": "Wipro Limited"
+  },
+  {
+    "id": "cognizant",
+    "name": "Cognizant",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Cognizant Technology Solutions"
+  },
+  {
+    "id": "accenture",
+    "name": "Accenture",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 45,
+    "pattern": "Company Practice Set",
+    "description": "Accenture PLC"
+  },
+  {
+    "id": "hcl",
+    "name": "HCL",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 35,
+    "pattern": "Company Practice Set",
+    "description": "HCL Technologies"
+  },
+  {
+    "id": "techmahindra",
+    "name": "Tech Mahindra",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 35,
+    "pattern": "Company Practice Set",
+    "description": "Tech Mahindra Limited"
+  },
+  {
+    "id": "capgemini",
+    "name": "Capgemini",
+    "type": "service",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Capgemini SE"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 45,
+    "pattern": "Company Practice Set",
+    "description": "Amazon Inc"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 50,
+    "pattern": "Company Practice Set",
+    "description": "Microsoft Corporation"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 50,
+    "pattern": "Company Practice Set",
+    "description": "Google LLC"
+  },
+  {
+    "id": "adobe",
+    "name": "Adobe",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Adobe Inc"
+  },
+  {
+    "id": "oracle",
+    "name": "Oracle",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 45,
+    "pattern": "Company Practice Set",
+    "description": "Oracle Corporation"
+  },
+  {
+    "id": "zoho",
+    "name": "Zoho",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Zoho Corporation"
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 45,
+    "pattern": "Company Practice Set",
+    "description": "PayPal Holdings"
+  },
+  {
+    "id": "flipkart",
+    "name": "Flipkart",
+    "type": "product",
+    "questionCount": 20,
+    "duration": 40,
+    "pattern": "Company Practice Set",
+    "description": "Flipkart Private Limited"
+  }
+]

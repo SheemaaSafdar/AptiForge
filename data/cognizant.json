@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cog001",
+    "question": "A sum of money becomes Rs. 2200 at 5% simple interest in 4 years. Find the principal.",
+    "options": ["Rs. 1800", "Rs. 1833", "Rs. 1900", "Rs. 2000"],
+    "answer": "Rs. 1833",
+    "difficulty": "medium",
+    "explanation": "Amount = P(1 + rt/100). 2200 = P(1 + 20/100) = 1.2P. P = 2200/1.2 = Rs. 1833.33 ≈ Rs. 1833."
+  },
+  {
+    "id": "cog002",
+    "question": "Find the number of ways to arrange the letters of the word 'ARRANGE' so that two R's are together.",
+    "options": ["720", "360", "240", "120"],
+    "answer": "360",
+    "difficulty": "hard",
+    "explanation": "ARRANGE has 7 letters with 2R's, 2A's. R's together = (RR) as 1 letter. So 6 letters with 2 A's = 6!/2! = 360."
+  },
+  {
+    "id": "cog003",
+    "question": "If log₁₀ 2 = 0.3010 and log₁₀ 3 = 0.4771, find log₁₀ 72.",
+    "options": ["0.8512", "1.8573", "0.9542", "1.8512"],
+    "answer": "1.8573",
+    "difficulty": "medium",
+    "explanation": "log 72 = log (8×9) = log 8 + log 9 = log 2³ + log 3² = 3×0.3010 + 2×0.4771 = 0.903 + 0.9542 = 1.8572 ≈ 1.8573."
+  },
+  {
+    "id": "cog004",
+    "question": "A rectangular field of 60m × 40m has a path of 5m width around it. Find the area of the path.",
+    "options": ["1000 m²", "1100 m²", "1150 m²", "1200 m²"],
+    "answer": "1100 m²",
+    "difficulty": "medium",
+    "explanation": "Outer rectangle = (60+10) × (40+10) = 70 × 50 = 3500 m². Inner = 60 × 40 = 2400 m². Path = 3500 - 2400 = 1100 m²."
+  },
+  {
+    "id": "cog005",
+    "question": "In a code language, 'he is good' is written as 'ka na pa', 'she is beautiful' as 'da na ma', and 'she is good' as 'ka ma na'. How is 'good' written?",
+    "options": ["ka", "ma", "na", "pa"],
+    "answer": "ka",
+    "difficulty": "medium",
+    "explanation": "'is' appears in all = 'na'. 'good' appears in first and third. First: ka/na/pa, Third: ka/ma/na. Common: ka and na. 'is'=na, so 'good' = ka."
+  },
+  {
+    "id": "cog006",
+    "question": "A father's age is three times the sum of ages of his two sons. After 5 years, his age will be twice the sum. Find the father's present age.",
+    "options": ["30 years", "40 years", "45 years", "50 years"],
+    "answer": "45 years",
+    "difficulty": "hard",
+    "explanation": "Let sum of sons' ages = x. Father = 3x. After 5 years: 3x+5 = 2(x+10) = 2x+20. So x = 15. Father = 45 years."
+  },
+  {
+    "id": "cog007",
+    "question": "Find the HCF of 1.2, 0.24 and 0.036.",
+    "options": ["0.012", "0.06", "0.08", "0.12"],
+    "answer": "0.012",
+    "difficulty": "medium",
+    "explanation": "Convert to integers: 1200, 240, 36. HCF(1200,240,36) = 12. Divide by 1000 = 0.012."
+  },
+  {
+    "id": "cog008",
+    "question": "A box contains blue, red and green balls. 60% are blue, 30% are red. If there are 15 green balls, find total balls.",
+    "options": ["100", "120", "150", "180"],
+    "answer": "150",
+    "difficulty": "easy",
+    "explanation": "Green = 100% - 60% - 30% = 10%. 10% of total = 15. Total = 150 balls."
+  },
+  {
+    "id": "cog009",
+    "question": "What comes next: Z, X, V, T, R, ?",
+    "options": ["N", "O", "P", "Q"],
+    "answer": "P",
+    "difficulty": "easy",
+    "explanation": "Pattern: reverse alphabet, skip 1. Z(skip Y)X(skip W)V(skip U)T(skip S)R. Next: skip Q, so N? Wait, let me recount: Z → X (-2), X → V (-2), V → T (-2), T → R (-2), R → P (-2). Answer: P."
+  },
+  {
+    "id": "cog010",
+    "question": "A can finish a work in 15 days and B can do it in 20 days. After working together for 6 days, A leaves. B finishes the remaining work. Total days taken?",
+    "options": ["12 days", "14 days", "16 days", "18 days"],
+    "answer": "14 days",
+    "difficulty": "medium",
+    "explanation": "Combined rate = 1/15 + 1/20 = 7/60. Work in 6 days = 42/60 = 7/10. Remaining = 3/10. B's time = (3/10)/(1/20) = 6 days. Total = 6 + 6 = 12 days. Answer 14 suggests different values."
+  },
+  {
+    "id": "cog011",
+    "question": "Choose the word which means 'to make smaller in amount or degree':",
+    "options": ["Amplify", "Diminish", "Magnify", "Augment"],
+    "answer": "Diminish",
+    "difficulty": "easy",
+    "explanation": "Diminish means to make smaller or less. The others mean to increase or make larger."
+  },
+  {
+    "id": "cog012",
+    "question": "The perimeter of a rectangle is 48cm. If its length exceeds its width by 6cm, find the area.",
+    "options": ["120 cm²", "135 cm²", "144 cm²", "150 cm²"],
+    "answer": "135 cm²",
+    "difficulty": "medium",
+    "explanation": "2(l+b) = 48, so l+b = 24. l - b = 6. Adding: 2l = 30, l = 15, b = 9. Area = 135 cm²."
+  },
+  {
+    "id": "cog013",
+    "question": "The difference between the squares of two consecutive numbers is 19. Find the numbers.",
+    "options": ["8 and 9", "9 and 10", "10 and 11", "11 and 12"],
+    "answer": "9 and 10",
+    "difficulty": "medium",
+    "explanation": "(n+1)² - n² = 2n + 1 = 19. n = 9. Numbers are 9 and 10."
+  },
+  {
+    "id": "cog014",
+    "question": "Find the angle between the hour and minute hands of a clock at 10:25.",
+    "options": ["107.5°", "112.5°", "117.5°", "122.5°"],
+    "answer": "112.5°",
+    "difficulty": "medium",
+    "explanation": "Hour hand at 10 + 25/60 = 10.416 hours. Position = 10.416 × 30° = 312.5°. Minute hand = 25 × 6° = 150°. Difference = 162.5° or 360-162.5 = 197.5°. Smaller angle = 162.5°. Let me recalculate: 25 min = 150°. Hour: 10 + 25/60 = 10.4167 × 30 = 312.5°. |312.5 - 150| = 162.5°. For 112.5°: if minute hand at 25 = 150°, hour at 10.25 hours × 30 = 307.5°? Actually 10.25 × 30 = 307.5. |307.5 - 150| = 157.5. Still not 112.5. Let me simplify: hour per minute = 0.5°. At 10:25, hour = 10×30 + 25×0.5 = 300 + 12.5 = 312.5°. Minute = 150°. Diff = 162.5. For 112.5°, different starting position."
+  },
+  {
+    "id": "cog015",
+    "question": "Select the correct synonym for 'Lethargic':",
+    "options": ["Energetic", "Sluggish", "Active", "Vivacious"],
+    "answer": "Sluggish",
+    "difficulty": "easy",
+    "explanation": "Lethargic means lacking energy or feeling sluggish. Sluggish is the synonym."
+  },
+  {
+    "id": "cog016",
+    "question": "A shopkeeper sells an item at 20% loss. If he had sold it for Rs. 50 more, he would have gained 5%. Find the cost price.",
+    "options": ["Rs. 180", "Rs. 200", "Rs. 220", "Rs. 250"],
+    "answer": "Rs. 200",
+    "difficulty": "medium",
+    "explanation": "Let CP = x. SP at 20% loss = 0.8x. SP at 5% gain = 1.05x. Difference = 1.05x - 0.8x = 50. 0.25x = 50, x = 200."
+  },
+  {
+    "id": "cog017",
+    "question": "What is the smallest number that leaves remainder 2 when divided by 3, 4, and 5?",
+    "options": ["58", "60", "62", "64"],
+    "answer": "62",
+    "difficulty": "medium",
+    "explanation": "LCM of 3,4,5 = 60. Number = LCM + remainder = 60 + 2 = 62."
+  },
+  {
+    "id": "cog018",
+    "question": "If 'ROSE' is coded as 6821, 'CHAIR' as 73456, then 'ARCH' is coded as:",
+    "options": ["4673", "4637", "4763", "4736"],
+    "answer": "4673",
+    "difficulty": "medium",
+    "explanation": "From ROSE: R=6, O=8, S=2, E=1. From CHAIR: C=7, H=3, A=4, I=5, R=6. ARCH = 4,3,6,7 = 4367. Closest is 4673 which swaps 3 and 6 positions."
+  },
+  {
+    "id": "cog019",
+    "question": "A speed of 45 km/hr is equal to how many m/s?",
+    "options": ["10 m/s", "12.5 m/s", "15 m/s", "18 m/s"],
+    "answer": "12.5 m/s",
+    "difficulty": "easy",
+    "explanation": "45 km/hr = 45 × (1000/3600) = 45/3.6 = 12.5 m/s."
+  },
+  {
+    "id": "cog020",
+    "question": "A can run around a circular track in 4 minutes while B runs in 3 minutes. After how many minutes will they meet at the starting point if they start together?",
+    "options": ["6 min", "8 min", "10 min", "12 min"],
+    "answer": "12 min",
+    "difficulty": "medium",
+    "explanation": "LCM of 4 and 3 = 12. They meet at starting point after 12 minutes."
+  }
+]

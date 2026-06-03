@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-fire"></i></span>
+                <span class="logo-text">AptiForge</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company.html">Companies</a></li>
+                <li><a href="topics.html">Topics</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <span id="navUserName">User</span>
+                <button class="btn btn-outline btn-sm" onclick="window.AptiForge.logout()">Logout</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1 id="welcomeMessage">Welcome!</h1>
+                <p>Track your progress and start practicing</p>
+            </div>
+
+            <div class="quick-actions">
+                <a href="test.html" class="quick-action-card">
+                    <button class="btn btn-success" style="width: 100%;">Start Quick Test</button>
+                </a>
+                <a href="company.html" class="quick-action-card">
+                    <button class="btn btn-primary" style="width: 100%;">Company Tests</button>
+                </a>
+                <a href="topics.html" class="quick-action-card">
+                    <button class="btn btn-secondary" style="width: 100%;">Topic Practice</button>
+                </a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-value" id="totalTests">0</span>
+                    <span class="stat-title">Tests Attempted</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="avgScore">0%</span>
+                    <span class="stat-title">Average Score</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="bestScore">0%</span>
+                    <span class="stat-title">Best Score</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value">24</span>
+                    <span class="stat-title">Topics Available</span>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <div class="section-header">
+                    <h2>Recent Tests</h2>
+                    <a href="profile.html" class="btn btn-outline btn-sm">View All</a>
+                </div>
+                <div class="cards-grid" id="recentTests">
+                    <div class="card" style="text-align: center; grid-column: 1 / -1;">
+                        <p style="color: var(--text-secondary);">No tests attempted yet.</p>
+                        <a href="test.html" class="btn btn-primary mt-2">Start Your First Test</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <div class="section-header">
+                    <h2>Activity History</h2>
+                </div>
+                <div class="card">
+                    <div id="testHistory">
+                        <p style="color: var(--text-secondary); text-align: center;">No test history yet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 AptiForge &mdash; For Students, By Students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

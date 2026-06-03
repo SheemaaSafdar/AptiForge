@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-fire"></i></span>
+                <span class="logo-text">AptiForge</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company.html">Companies</a></li>
+                <li><a href="topics.html">Topics</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <span id="navUserName">User</span>
+                <button class="btn btn-outline btn-sm" onclick="window.AptiForge.logout()">Logout</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="profile-page">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar" id="profileAvatar">U</div>
+                <div class="profile-info">
+                    <h1 id="profileName">User</h1>
+                    <p id="profileEmail">user@example.com</p>
+                    <div class="profile-stats">
+                        <div>
+                            <span id="totalTestsProfile">0</span> Tests
+                        </div>
+                        <div>
+                            <span id="avgScoreProfile">0%</span> Avg
+                        </div>
+                        <div>
+                            <span id="bestScoreProfile">0%</span> Best
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h2>All Test Results</h2>
+                <div id="allResults">
+                    <p style="color: var(--text-secondary); text-align: center;">No tests yet</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="test.html" class="btn btn-success btn-lg">Start New Test</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 AptiForge &mdash; For Students, By Students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (!window.AptiForge.requireLogin()) return;
+
+            const user = window.AptiForge.getUser();
+            const results = window.AptiForge.getTestResults();
+
+            const nameEl = document.getElementById('profileName');
+            const emailEl = document.getElementById('profileEmail');
+            const avatarEl = document.getElementById('profileAvatar');
+            const navUserName = document.getElementById('navUserName');
+
+            if (user) {
+                const displayName = user.name || user.email?.split('@')[0] || 'User';
+                if (nameEl) nameEl.textContent = displayName;
+                if (emailEl) emailEl.textContent = user.email || '';
+                if (avatarEl) avatarEl.textContent = displayName.charAt(0).toUpperCase();
+                if (navUserName) navUserName.textContent = displayName;
+            }
+
+            const totalEl = document.getElementById('totalTestsProfile');
+            const avgEl = document.getElementById('avgScoreProfile');
+            const bestEl = document.getElementById('bestScoreProfile');
+
+            if (totalEl) totalEl.textContent = results.length;
+            if (avgEl && results.length > 0) {
+                const avg = Math.round(results.reduce((s, r) => s + (r.percentage || 0), 0) / results.length);
+                avgEl.textContent = avg + '%';
+            }
+            if (bestEl && results.length > 0) {
+                bestEl.textContent = Math.max(...results.map(r => r.percentage || 0)) + '%';
+            }
+
+            const allResultsEl = document.getElementById('allResults');
+            if (allResultsEl && results.length > 0) {
+                allResultsEl.innerHTML = `
+                    <ul class="activity-list">
+                        ${results.map(r => `
+                            <li class="activity-item">
+                                <div>
+                                    <span class="activity-name">${r.testName || 'Test'}</span>
+                                    <span style="color: var(--text-muted); font-size: 0.8rem;">${formatDate(r.date)}</span>
+                                </div>
+                                <span class="activity-score">${r.percentage}%</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                `;
+            }
+        });
+
+        function formatDate(dateString) {
+            if (!dateString) return '';
+            const date = new Date(dateString);
+            return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        }
+    </script>
+</body>
+</html>

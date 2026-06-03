@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AptiForge - Aptitude Practice for Students</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-fire"></i></span>
+                <span class="logo-text">AptiForge</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="company.html">Companies</a></li>
+                <li><a href="topics.html">Topics</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="nav-auth" id="navAuth">
+                <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="register.html" class="btn btn-primary btn-sm">Sign Up</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Master Aptitude for <span class="highlight">Placements</span></h1>
+                <p class="hero-subtitle">
+                    Practice company-specific and topic-wise aptitude questions.
+                    Built by students, for students preparing for campus placements.
+                </p>
+                <div class="hero-buttons">
+                    <a href="test.html" class="btn btn-success btn-lg">Start Practice</a>
+                    <a href="topics.html" class="btn btn-secondary btn-lg">Browse Topics</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">420+</span>
+                        <span class="stat-label">Questions</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">16</span>
+                        <span class="stat-label">Companies</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20</span>
+                        <span class="stat-label">Topics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why AptiForge?</h2>
+            <p class="section-subtitle">Simple, effective aptitude practice</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-question-circle"></i></div>
+                    <h3>Quality Questions</h3>
+                    <p>Realistic aptitude questions matching actual placement patterns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-building"></i></div>
+                    <h3>Company-wise Tests</h3>
+                    <p>Practice tests designed for TCS, Infosys, Amazon, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Topic-wise Practice</h3>
+                    <p>Focus on specific topics like percentages, logical reasoning, etc.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Detailed Review</h3>
+                    <p>See your answers, correct answers, and explanations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies preview section -->
+    <section class="companies-preview">
+        <div class="container">
+            <h2 class="section-title">Company-wise Practice</h2>
+            <p class="section-subtitle">Tests tailored to specific company patterns</p>
+
+            <h3 style="color: #0f172a; margin: 20px 0 15px; font-size: 1.1rem;">Service-based Companies</h3>
+            <div class="cards-grid">
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">TCS</span>
+                        <span class="card-badge badge-service">Service</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>40 minutes</span>
+                    </div>
+                    <a href="test.html?company=tcs" class="btn btn-primary">Start Test</a>
+                </div>
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">Infosys</span>
+                        <span class="card-badge badge-service">Service</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>35 minutes</span>
+                    </div>
+                    <a href="test.html?company=infosys" class="btn btn-primary">Start Test</a>
+                </div>
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">Wipro</span>
+                        <span class="card-badge badge-service">Service</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>35 minutes</span>
+                    </div>
+                    <a href="test.html?company=wipro" class="btn btn-primary">Start Test</a>
+                </div>
+            </div>
+
+            <h3 style="color: #0f172a; margin: 30px 0 15px; font-size: 1.1rem;">Product-based Companies</h3>
+            <div class="cards-grid">
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">Amazon</span>
+                        <span class="card-badge badge-product">Product</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>45 minutes</span>
+                    </div>
+                    <a href="test.html?company=amazon" class="btn btn-primary">Start Test</a>
+                </div>
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">Microsoft</span>
+                        <span class="card-badge badge-product">Product</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>50 minutes</span>
+                    </div>
+                    <a href="test.html?company=microsoft" class="btn btn-primary">Start Test</a>
+                </div>
+                <div class="company-card">
+                    <div class="company-header">
+                        <span class="company-name">Google</span>
+                        <span class="card-badge badge-product">Product</span>
+                    </div>
+                    <div class="company-meta">
+                        <span>20 Questions</span>
+                        <span>50 minutes</span>
+                    </div>
+                    <a href="test.html?company=google" class="btn btn-primary">Start Test</a>
+                </div>
+            </div>
+
+            <a href="company.html" class="expand-btn" role="button" aria-expanded="false">
+                <span class="expand-text">View All Companies</span>
+                <span class="expand-icon">&#9660;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Topics preview section -->
+    <section class="features" style="background-color: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">Topic-wise Practice</h2>
+            <p class="section-subtitle">Master specific aptitude topics</n>
+
+            <div class="cards-grid">
+                <div class="topic-card" onclick="location.href='test.html?topic=percentages'">
+                    <div class="topic-icon"><i class="fas fa-percent"></i></div>
+                    <h3>Percentages</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-easy">Easy</span>
+                        <span class="card-badge badge-medium">Medium</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+                <div class="topic-card" onclick="location.href='test.html?topic=profit-loss'">
+                    <div class="topic-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <h3>Profit and Loss</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-easy">Easy</span>
+                        <span class="card-badge badge-hard">Hard</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+                <div class="topic-card" onclick="location.href='test.html?topic=time-work'">
+                    <div class="topic-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Time and Work</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-medium">Medium</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+                <div class="topic-card" onclick="location.href='test.html?topic=time-speed-distance'">
+                    <div class="topic-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Time, Speed & Distance</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-medium">Medium</span>
+                        <span class="card-badge badge-hard">Hard</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+                <div class="topic-card" onclick="location.href='test.html?topic=logical'">
+                    <div class="topic-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Logical Reasoning</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-easy">Easy</span>
+                        <span class="card-badge badge-hard">Hard</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+                <div class="topic-card" onclick="location.href='test.html?topic=synonyms'">
+                    <div class="topic-icon"><i class="fas fa-language"></i></div>
+                    <h3>Verbal Ability</h3>
+                    <p class="topic-count">20 Questions</p>
+                    <div class="topic-difficulty">
+                        <span class="card-badge badge-easy">Easy</span>
+                        <span class="card-badge badge-medium">Medium</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Practice</button>
+                </div>
+            </div>
+
+            <a href="topics.html" class="expand-btn" role="button" aria-expanded="false">
+                <span class="expand-text">View All Topics</span>
+                <span class="expand-icon">&#9660;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 AptiForge &mdash; For Students, By Students</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script>
+        // Check if user is logged in and update nav
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = window.AptiForge.getUser();
+            const navAuth = document.getElementById('navAuth');
+            if (user && navAuth) {
+                navAuth.innerHTML = `
+                    <a href="dashboard.html" class="btn btn-primary btn-sm">Dashboard</a>
+                    <button class="btn btn-outline btn-sm" onclick="window.AptiForge.logout()">Logout</button>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

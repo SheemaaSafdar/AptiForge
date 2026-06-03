@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-header">
+            <div class="logo-icon" style="margin: 0 auto 15px;"><i class="fas fa-fire"></i></div>
+            <h1>Create Account</h1>
+            <p>Start your aptitude practice journey</p>
+        </div>
+
+        <form id="registerForm">
+            <div class="form-group">
+                <label class="form-label" for="name">Name</label>
+                <input type="text" id="name" class="form-input" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" id="email" class="form-input" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="password">Password</label>
+                <input type="password" id="password" class="form-input" placeholder="Create a password" required minlength="6">
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" class="form-input" placeholder="Confirm your password" required>
+            </div>
+            <div id="registerError" class="form-error" style="display: none;"></div>
+            <button type="submit" class="btn btn-success" style="width: 100%; margin-top: 15px;">Sign Up</button>
+        </form>
+
+        <p class="form-text" style="margin-top: 20px;">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const errorEl = document.getElementById('registerError');
+
+            if (!name || !email || !password || !confirmPassword) {
+                errorEl.textContent = 'Please fill in all fields';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            if (password !== confirmPassword) {
+                errorEl.textContent = 'Passwords do not match';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            if (password.length < 6) {
+                errorEl.textContent = 'Password must be at least 6 characters';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem('aptiforge_users') || '[]');
+            if (users.find(u => u.email === email)) {
+                errorEl.textContent = 'Email already registered';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            users.push({ name, email, password });
+            localStorage.setItem('aptiforge_users', JSON.stringify(users));
+
+            window.AptiForge.setUser({ email, name });
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+</html>

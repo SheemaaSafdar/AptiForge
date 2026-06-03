@@ -1,0 +1,12 @@
+{
+  "name": "aptiforge",
+  "version": "1.0.0",
+  "description": "Aptitude Practice for Students",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

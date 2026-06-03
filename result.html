@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-fire"></i></span>
+                <span class="logo-text">AptiForge</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company.html">Companies</a></li>
+                <li><a href="topics.html">Topics</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <span id="navUserName">User</span>
+                <button class="btn btn-outline btn-sm" onclick="window.AptiForge.logout()">Logout</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="result-page">
+        <div class="container">
+            <div class="result-card">
+                <h2 id="resultTestName" style="color: var(--text-primary); margin-bottom: 10px;">Test Result</h2>
+                <div class="result-score" id="score">0%</div>
+                <p class="result-message" id="resultMessage">Calculating...</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 0%"></div>
+                </div>
+
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span class="value result-correct" id="correctCount">0</span>
+                        <span class="label">Correct</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="value result-wrong" id="wrongCount">0</span>
+                        <span class="label">Wrong</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="value result-skipped" id="skippedCount">0</span>
+                        <span class="label">Skipped</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="value" id="timeTaken">00:00</span>
+                        <span class="label">Time</span>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn btn-primary" onclick="retakeTest()">Retake Test</button>
+                    <button class="btn btn-secondary" onclick="goToDashboard()">Dashboard</button>
+                </div>
+            </div>
+
+            <div class="question-review" id="questionReview">
+                <h2>Question Review</h2>
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 AptiForge &mdash; For Students, By Students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/result.js"></script>
+</body>
+</html>

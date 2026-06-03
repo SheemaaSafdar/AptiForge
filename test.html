@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-fire"></i></span>
+                <span class="logo-text">AptiForge</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company.html">Companies</a></li>
+                <li><a href="topics.html">Topics</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <span id="navUserName">User</span>
+                <button class="btn btn-outline btn-sm" onclick="window.AptiForge.logout()">Logout</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="test-page">
+        <div class="container">
+            <div class="test-header">
+                <div class="test-info">
+                    <h2 id="testName">Loading Test...</h2>
+                    <p style="color: var(--text-secondary);"><span id="questionCount">0</span> Questions</p>
+                </div>
+                <div class="test-timer" id="timer">00:00</div>
+            </div>
+
+            <div class="test-container">
+                <div class="question-card">
+                    <div class="question-number" id="questionNumber">Question 1 of 20</div>
+                    <div class="question-text" id="questionText">Loading question...</div>
+                    <div id="optionsContainer">
+                        <div class="loading">
+                            <div class="loading-spinner"></div>
+                        </div>
+                    </div>
+
+                    <div class="test-navigation">
+                        <button class="btn btn-secondary" id="prevBtn" onclick="prevQuestion()">Previous</button>
+                        <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Next</button>
+                        <button class="btn btn-success" id="submitBtn" onclick="submitTest()">Submit Test</button>
+                    </div>
+                </div>
+
+                <div class="question-nav">
+                    <h3>Questions</h3>
+                    <div class="question-grid" id="questionNavGrid"></div>
+                    <div class="question-nav-legend">
+                        <div class="legend-item">
+                            <span class="legend-dot answered"></span>
+                            <span>Answered</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot current"></span>
+                            <span>Current</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot unanswered"></span>
+                            <span>Unanswered</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 10px; font-size: 0.85rem; color: var(--text-muted);">
+                        Answered: <span id="answeredCount">0</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/test.js"></script>
+</body>
+</html>

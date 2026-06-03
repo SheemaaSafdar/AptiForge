@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AptiForge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-header">
+            <div class="logo-icon" style="margin: 0 auto 15px;"><i class="fas fa-fire"></i></div>
+            <h1>Welcome Back</h1>
+            <p>Sign in to continue practicing</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" id="email" class="form-input" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="password">Password</label>
+                <input type="password" id="password" class="form-input" placeholder="Enter your password" required>
+            </div>
+            <div id="loginError" class="form-error" style="display: none;"></div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;">Login</button>
+        </form>
+
+        <p class="form-text" style="margin-top: 20px;">
+            Don't have an account? <a href="register.html">Sign up</a>
+        </p>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorEl = document.getElementById('loginError');
+
+            if (!email || !password) {
+                errorEl.textContent = 'Please fill in all fields';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem('aptiforge_users') || '[]');
+            const user = users.find(u => u.email === email);
+
+            if (!user || user.password !== password) {
+                errorEl.textContent = 'Invalid email or password';
+                errorEl.style.display = 'block';
+                return;
+            }
+
+            window.AptiForge.setUser({ email: user.email, name: user.name });
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+</html>
